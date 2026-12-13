@@ -1,6 +1,5 @@
 <script setup lang="ts">
-import light from '@diagrams/how-it-works.svg'
-import dark from '@diagrams/how-it-works-dark.svg'
+import diagram from '@diagrams/how-it-works-dark.svg'
 import DiagramViewer from '@/components/DiagramViewer.vue'
 import SectionHead from '@/components/SectionHead.vue'
 import { Card } from '@/components/ui/card'
@@ -21,10 +20,10 @@ const loops = [
         <p>
           Match each numbered arrow to the same circle below the diagram.
           Hover over a step or use Tab to highlight the pair. On a small screen,
-          select Enlarge and scroll across the diagram.
+          scroll across the diagram.
         </p>
       </SectionHead>
-      <DiagramViewer :light="light" :dark="dark" title="How Tollgate works, in eleven steps" />
+      <DiagramViewer :src="diagram" title="How Tollgate works, in eleven steps" />
       <h2 class="font-display text-2xl font-semibold">Rules that apply across the workflow</h2>
       <ul class="m-0 grid list-none gap-x-10 gap-y-6 p-0 md:grid-cols-2">
         <li
