@@ -4,7 +4,7 @@ import vue from '@vitejs/plugin-vue'
 import tailwindcss from '@tailwindcss/vite'
 import { defineConfig } from 'vite'
 
-// The hero picture comes from Tollgate's own diagrams, so the site and the README
+// The artwork comes from Tollgate's own diagrams, so the site and the README
 // show the same picture. TOLLGATE_DIR is a checkout of tollgate-ai/tollgate. By
 // default it sits next to this repository, in ../tollgate.
 const tollgate = resolve(process.env.TOLLGATE_DIR ?? fileURLToPath(new URL('../tollgate', import.meta.url)))

@@ -27,8 +27,8 @@ const steps = [
         </div>
       </div>
       <ol class="m-0 list-none p-0">
-        <li v-for="s in steps" :key="s.n" class="grid grid-cols-[64px_1fr] gap-5 border-t border-line py-6">
-          <span :class="['pt-1 font-mono text-sm tracking-[0.12em]', s.tone]">{{ s.n }}</span>
+        <li v-for="s in steps" :key="s.n" class="grid grid-cols-[36px_1fr] gap-5 border-t border-line py-6">
+          <span :class="['step-badge', s.tone]">{{ s.n }}</span>
           <div class="flex flex-col gap-1.5">
             <h3 class="font-display text-[22px] font-semibold">{{ s.title }}</h3>
             <p class="max-w-xl leading-relaxed text-muted-foreground">{{ s.text }}</p>
