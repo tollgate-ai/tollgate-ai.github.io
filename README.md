@@ -1,3 +1,5 @@
+<img src="public/favicon.svg" width="72" height="72" alt="Tollgate" />
+
 # Tollgate website
 
 This repository is the source of [tollgate-ai.github.io](https://tollgate-ai.github.io/), the home page of Tollgate.
@@ -59,3 +61,22 @@ The pictures come from tollgate-ai/tollgate's main at build time, so a picture r
 ## Licence
 
 Apache License 2.0, the same as Tollgate. See `LICENSE` and `NOTICE`.
+
+## Diagram viewer
+
+The hero uses the entire ticket journey. The workflow viewer loads the
+current scene as an SVG object so its CSS, animation and keyboard highlights
+work without modifying the file. Use trusted diagrams only. Step numbers
+refer to arrows. The rules below the picture apply across the workflow.
+
+Run `TOLLGATE_DIR=/path/to/tollgate npm run build` to test a plugin branch.
+After the plugin update lands, rebuild the site from that revision. Other
+projects can run `python3 -m diagram viewer path/to/diagram.svg` from the
+plugin root to get a script-free viewer for their own diagrams.
+
+## Brand files
+
+The header, hero and footer share the same SVG as the browser tab.
+Keep `public/favicon.svg` identical to the plugin's `assets/brand/tg-splice.svg`.
+The sharing card uses the same paths in `tg-preview.svg`. Regenerate the
+1200 × 630 image with `inkscape tg-preview.svg -o public/tg-preview.png`.

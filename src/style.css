@@ -44,8 +44,11 @@
   background-size: 32px 32px;
 }
 
-/* The hero picture is the repository's own SVG, sized to the page. */
-.hero-picture svg { width: 100%; height: auto; display: block; }
+/* Use the step accent for the border and the tinted interior. */
+.step-badge {
+  @apply inline-grid size-9 place-items-center rounded-full border border-current font-mono text-sm font-bold;
+  background: color-mix(in srgb, currentColor 10%, transparent);
+}
 
 @keyframes go { from { left: -50px } to { left: 100% } }
 @keyframes stop {
