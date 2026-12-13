@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<title>Tollgate for Claude Code</title>
+<defs><pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#202936"/></pattern></defs>
+<rect width="1200" height="630" fill="#0b0f15"/>
+<rect width="1200" height="630" fill="url(#grid)"/>
+<g transform="translate(84 88) scale(.39)">
+<rect width="256" height="256" rx="59" fill="#15171b"/>
+<g transform="translate(17 -1) skewX(-7)">
+<path fill="#f7f7f5" d="M18 99L78 39H79V70H143L114 99H79V127Q79 143 96 143H105V172H94Q47 172 47 128V99Z"/>
+<path fill="#f7f7f5" fill-rule="evenodd" d="M156 70H215V164Q215 219 158 219H65L94 190H156Q184 190 184 166V161Q174 172 153 172C124 172 105 149 105 121L156 70ZM160 99C128 99 128 144 160 144C192 144 192 99 160 99Z"/>
+</g><rect width="256" height="256" rx="59" fill="none" stroke="#48505b" stroke-width="3"/></g>
+<g font-family="DejaVu Sans" font-weight="bold" fill="#f7f7f5">
+<text x="214" y="156" font-size="52">Tollgate</text>
+<text x="78" y="337" font-size="80" letter-spacing="-3">AI writes the code.</text>
+<text x="78" y="435" font-size="80" letter-spacing="-3" fill="#f2b83f">Tests guard the merge.</text>
+<text x="84" y="542" font-family="DejaVu Sans Mono" font-size="23" fill="#b5c0cf" letter-spacing="3">A PLUGIN FOR CLAUDE CODE</text>
+</g></svg>
